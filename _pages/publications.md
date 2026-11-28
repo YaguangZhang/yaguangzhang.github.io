@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: "Publications"
-excerpt: "It's all about papers."
+title: "Publications and Intellectual Property"
+excerpt: "It's all about research outputs."
 permalink: /publications/
 author_profile: true
 ---
