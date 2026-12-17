@@ -35,15 +35,15 @@ author_profile: true
 
 2.  October 2023 – January 2026. **Clinical Assistant Professor in Online Education**. Department of Agricultural & Biological Engineering and the Department of Agricultural Sciences Education & Communication, Purdue University, West Lafayette, Indiana, USA.
 
-Research activities and responsibilities across both faculty appointments:
+    Research activities and responsibilities across both faculty appointments:
 
-- Lead interdisciplinary research in physical AI, autonomous agricultural systems, rural wireless communications, wireless propagation modeling, agricultural data science and interoperability, and intelligent transportation infrastructure.
+    - Lead interdisciplinary research in physical AI, autonomous agricultural systems, rural wireless communications, wireless propagation modeling, agricultural data science and interoperability, and intelligent transportation infrastructure.
 
-- Serve as PI and Co-PI on externally and internally funded research and educational initiatives.
+    - Serve as PI and Co-PI on externally and internally funded research and educational initiatives.
 
-- Lead and mentor interdisciplinary student research involving robotics, embedded systems, signal processing, machine learning, and digital agriculture.
+    - Lead and mentor interdisciplinary student research involving robotics, embedded systems, signal processing, machine learning, and digital agriculture.
 
-- Serve as Workforce Development Co-Lead for the NSF Engineering Research Center for the Internet of Things for Precision Agriculture (IoT4Ag) and Program Director for IoT4Ag AgBridge (2025 – Present), overseeing approximately \$650,000 in workforce development funding at Purdue and translating engineering research into educational resources, experiential learning, and interdisciplinary workforce development opportunities.
+    - Serve as Workforce Development Co-Lead for the NSF Engineering Research Center for the Internet of Things for Precision Agriculture (IoT4Ag) and Program Director for IoT4Ag AgBridge (2025 – Present), overseeing approximately \$650,000 in workforce development funding at Purdue and translating engineering research into educational resources, experiential learning, and interdisciplinary workforce development opportunities.
 
 3.  September 2021 – September 2023. **Postdoctoral Research Assistant**. Elmore Family School of Electrical and Computer Engineering, Purdue University, West Lafayette, Indiana, USA.
 
@@ -561,17 +561,17 @@ Research activities and responsibilities across both faculty appointments:
 
 ## Recommendation Letters and Academic Career Support
 
-## October 2024 – Present. Provide personalized academic and professional recommendation letters supporting the educational, research, and career advancement of undergraduate and graduate students, research mentees, and early-career professionals.
+October 2024 – Present. Provide personalized academic and professional recommendation letters supporting the educational, research, and career advancement of undergraduate and graduate students, research mentees, and early-career professionals.
 
-- Scope: Support applications for graduate and undergraduate programs, competitive fellowships and scholarships, research funding, academic honors, research internships, faculty positions, and professional appointments.
+- **Scope**: Support applications for graduate and undergraduate programs, competitive fellowships and scholarships, research funding, academic honors, research internships, faculty positions, and professional appointments.
 
-- Contributions: Supported 84 recommendation and nomination records for 23 individuals (5 in 2024, 19 in 2025, and 60 in 2026), reflecting an expanding commitment to academic mentorship, student success, and professional development.
+- **Contributions**: Supported 84 recommendation and nomination records for 23 individuals (5 in 2024, 19 in 2025, and 60 in 2026), reflecting an expanding commitment to academic mentorship, student success, and professional development.
 
-- Institutional Reach: Supported applications to leading domestic and international academic institutions, including Massachusetts Institute of Technology (MIT), Harvard University, Yale University, University of Cambridge, Princeton University, University of Pennsylvania, Columbia University, University of Michigan, and Purdue University.
+- **Institutional Reach**: Supported applications to leading domestic and international academic institutions, including Massachusetts Institute of Technology (MIT), Harvard University, Yale University, University of Cambridge, Princeton University, University of Pennsylvania, Columbia University, University of Michigan, and Purdue University.
 
-- Impacts: Contributed to successful graduate program admissions, competitive fellowship and scholarship awards, research funding, travel awards, and academic recognition, helping mentees pursue advanced education, research excellence, and professional growth.
+- **Impacts**: Contributed to successful graduate program admissions, competitive fellowship and scholarship awards, research funding, travel awards, and academic recognition, helping mentees pursue advanced education, research excellence, and professional growth.
 
-## *Detailed individual recommendation records are maintained privately to protect applicant confidentiality.*
+*Detailed individual recommendation records are maintained privately to protect applicant confidentiality.*
 
 ## Peer Reviews
 

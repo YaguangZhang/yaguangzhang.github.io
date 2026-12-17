@@ -8,7 +8,7 @@ author_profile: true
 
 ## <span class="mark">Selected Awards</span>
 
-1.  2026\. **AgWireless’26 Travel Grant Award (\$2,000)**. *ARA User Program and AgRuralG Workshop (Plenary Program)*. Iowa State University, Ames, Iowa, USA.
+1.  2026\. **AgWireless’26 Travel Grant Award (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>2,000)**. *ARA User Program and AgRuralG Workshop (Plenary Program)*. Iowa State University, Ames, Iowa, USA.
 
 2.  2026\. **Presentation with Distinction (Student Award; Top 20% of Presentations)**. *Project Rosa: An Off-Grid Edge Computing Gateway for Agricultural Data*. Awarded to undergraduate mentee Pavle Duric; served as a research co-author and faculty co-mentor. Summer Undergraduate Research Symposium, Office of Undergraduate Research, Purdue University.
 
@@ -28,17 +28,17 @@ author_profile: true
 
 10. 2023\. **High-Quality Review**. Acknowledged by the Editor-in-Chief. IEEE Vehicular Technology Magazine. IEEE Vehicular Technology Society (VTS).
 
-11. 2021\. **Student Travel Support (\$200 for Accommodation)**. 24th IEEE International Intelligent Transportation Systems Conference (ITSC). IEEE Intelligent Transportation Systems Society (ITSS).
+11. 2021\. **Student Travel Support (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>200 for Accommodation)**. 24th IEEE International Intelligent Transportation Systems Conference (ITSC). IEEE Intelligent Transportation Systems Society (ITSS).
 
-12. 2020\. **Student Poster Competition First Prize (\$1,000)**. *Dynamic High-Precision Field Shape Generation via Combine GPS Tracks*. Unlocking the Agricultural Data Revolution. Foundation for Food & Agriculture Research (FFAR).
+12. 2020\. **Student Poster Competition First Prize (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>1,000)**. *Dynamic High-Precision Field Shape Generation via Combine GPS Tracks*. Unlocking the Agricultural Data Revolution. Foundation for Food & Agriculture Research (FFAR).
 
-13. 2020\. **Student Poster Competition Honorary Mention Prize (\$100)**. *Generating Product Traceability Trees for Harvesting from GPS Tracks*. Unlocking the Agricultural Data Revolution. Foundation for Food & Agriculture Research (FFAR).
+13. 2020\. **Student Poster Competition Honorary Mention Prize (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>100)**. *Generating Product Traceability Trees for Harvesting from GPS Tracks*. Unlocking the Agricultural Data Revolution. Foundation for Food & Agriculture Research (FFAR).
 
-14. 2020\. **Student Poster Competition Honorary Mention Prize (\$100)**. *Large-Scale Cellular Coverage Analyses for UAV Data Relay via Channel Modeling*. Unlocking the Agricultural Data Revolution. Foundation for Food & Agriculture Research (FFAR).
+14. 2020\. **Student Poster Competition Honorary Mention Prize (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>100)**. *Large-Scale Cellular Coverage Analyses for UAV Data Relay via Channel Modeling*. Unlocking the Agricultural Data Revolution. Foundation for Food & Agriculture Research (FFAR).
 
 15. 2019\. **Student Travel Support (Airfare and Two Nights of Accommodation)**. 6th Millimeter-Wave Research Coordination Networks (mmW RCN) Workshop. National Science Foundation (NSF).
 
-16. 2018\. **Outstanding Student Poster Presentation Award (\$250)**. *Generating Product Traceability Trees for Harvesting from GPS Tracks*. ASABE Annual International Meeting.
+16. 2018\. **Outstanding Student Poster Presentation Award (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>250)**. *Generating Product Traceability Trees for Harvesting from GPS Tracks*. ASABE Annual International Meeting.
 
 17. 2015\. **Student Travel Scholarship (Five Nights of Accommodation)**. 18th IEEE International Intelligent Transportation Systems Conference (ITSC). IEEE Intelligent Transportation Systems Society (ITSS).
 
@@ -60,79 +60,83 @@ author_profile: true
 
 1.  January 1, 2027 – December 31, 2029. **Co-PI**. *Robotics for Food Safety: Building K–12 Competencies in Food System Innovation Through Robotics-Enhanced Food Safety Education*. National Institute of Food and Agriculture (NIFA), U.S. Department of Agriculture (USDA).
 
-- Total amount: **\$649,997**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>649,997**
 
 2.  January 2027 – December 2028. **Co-PI**. *Detection of Pavement Failures Using 3D GPR for Thin Bonded Concrete Overlays on Asphalt*. Indiana Department of Transportation (INDOT), SPR-5117.
 
-- Total anticipated project amount: **\$233,818**
+    - Total anticipated project amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>233,818**
 
 3.  January 1, 2027 – June 30, 2028. **Key Personnel**. *PURDUE FRONTIER (Farm-Ready Operations Network for Technology Innovation and Emerging Research) Initiative*. College of Agriculture BIG IDEAS Challenge (Phase II Project Grant), Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$150,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>150,000**
 
 4.  January 1, 2025 – August 31, 2030. **Co-PI (Purdue subaward); Workforce Development Co-Lead**. *NSF Engineering Research Center for the Internet of Things for Precision Agriculture (IoT4Ag)*. National Science Foundation (NSF) Award EEC-1941529, via University of Pennsylvania.
 
-- Total NSF funding obligated to the center: **\$37,780,463**
+    - Total NSF funding obligated to the center: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>37,780,463**
 
-  - Purdue budget allocation: **\$5,801,591**
+      - Purdue budget allocation: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>5,801,591**
 
-    - Purdue Engineering Workforce Development (EWD) budget allocation: **\$649,588.63**
+        - Purdue Engineering Workforce Development (EWD) budget allocation: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>649,588.63**
 
 5.  August 29 – September 1, 2026. **Awardee**. *AgWireless’26 Travel Grant Award: ARA User Program and AgRuralG Workshop (Plenary Program)*. Iowa State University, Ames, Iowa, USA.
 
-- Total amount: **\$2,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>2,000**
 
 6.  February 2026. **Invited Speaker**. *Travel Support*. Teacher Training for Nourish the Future, Commodity Classic 2026. San Antonio, Texas, USA.
 
-- Total amount: **\$1,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>1,000**
 
 7.  December 15, 2025 – June 15, 2026. **PI**. *Micro-Modules for Digital & Precision Agriculture: A Dual-Track ExEd Program for Preservice and In-Service Ag Teachers*. Office of Experiential Education (ExEd), Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$5,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>5,000**
 
 8.  December 1, 2025 – November 2, 2026. **Co-PI**. *SignAI: Charting an Actionable Latent Space of Crop Signatures: Multi-Modality Sensing, Bio-Inspired Generative AI Modeling, and Farmer-in-the-Loop Feedback*. Defense Advanced Research Projects Agency (DARPA) Other Transaction Agreement HR0011269E066.
 
-- Total amount: **\$450,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>450,000**
 
 9.  December 1, 2025 – June 1, 2026. **Key Personnel**. *Farm of the Future: Building AI-Ready Ag Digital Twins*. College of Agriculture BIG IDEAS Challenge (Phase I Launch Grant), Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$15,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>15,000**
 
 10. August 25, 2025 – May 9, 2026. **Faculty Fellow**. *Instruction Matters: Purdue Academic Course Transformation (IMPACT) Course Redesign for ASM 59100 – Agricultural Data Visualization and Edge Computing with Professor Dharmendra Saraswat*. Office of the Provost, Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$10,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>10,000**
 
 11. February 1, 2025 – January 31, 2028. **PI**. *CableLabs’ Spectrum Monitoring Project*. Cable Television Laboratories, Inc. (CableLabs).
 
-- Total amount: **\$10,000** in-kind equipment contribution
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>10,000** in-kind equipment contribution
 
 12. January 1, 2025 – December 31, 2026. **PI**. *Tractor Auto Pilot (TAP): Innovating Farmer-Centric Solutions for Automating Agricultural Vehicles with Advanced Rural Wireless and Physical AI*. Office of Research’s Type II Laboratory and University Core Facility Research Equipment Program. Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$281,326**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>281,326**
 
-  - Research equipment: **\$209,707**
+      - Research equipment: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>209,707**
 
-  - Departmental matching funds from Agricultural and Biological Engineering for graduate research assistant support: **\$71,619**
+      - Departmental matching funds from Agricultural and Biological Engineering for graduate research assistant support: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>71,619**
 
 13. January 1, 2025 – July 31, 2026. **PI**. *Tree of Tables (ToT): A Maximally Interoperable Model for Producer-Centric Data Implemented as Two NAPDC Use Cases*. National Agricultural Producers Data Cooperative (NAPDC) Convening Awards, University of Nebraska-Lincoln. National Institute of Food and Agriculture (NIFA), U.S. Department of Agriculture (USDA). Grant No. 2024-77039-43724, Subaward No. 25-6231-0439-008.
 
-- Total amount: **\$58,105**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>58,105**
 
 14. January 1, 2025 – December 31, 2025. **PI**. *UAV6G-AgriNet: Field-Level Connectivity for Autonomous Tractors in Sustainable Agriculture*. Nokia Donations Program. Nokia Solutions and Networks Oy, Karakaari 7, Espoo, FI-02610, Finland.
 
-- Total amount: **EUR 60,000**
+    - Total amount: **EUR 60,000**
 
 15. September 1, 2024 – August 31, 2027. **Co-PI**. *Enhancing Pavement Instrumentation and Monitoring: A Novel Edge-First, Network Level Solution for Pavement and Roadside Sensors and Live Data Visualization*. Indiana Department of Transportation (INDOT) Joint Transportation Research Program (JTRP) SPR-4918.
 
-- Total amount: **\$350,000**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>350,000**
 
-16. October 1, 2023 – September 30, 2026. **PI**. *Startup Funds from the Agricultural and Biological Engineering (ABE) Department*. Purdue University, West Lafayette, Indiana, USA.
+16. October 1, 2023 – August 31, 2028. **PI**. *Startup Funds for Faculty Summer Salary from the College of Agriculture*. Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$40,000** (\$20,000 for equipment, \$10,000 for instructional support, and \$10,000 in discretionary funds)
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>44,142.73**
 
-17. January 1, 2022 – March 31, 2025. **Co-PI**. *Automated Record Keeping for Maintenance Operations via Tracking of Maintenance Vehicles using Telematics Tracks*. Indiana Department of Transportation (INDOT) Joint Transportation Research Program (JTRP) SPR-4605.
+17. October 1, 2023 – September 30, 2026. **PI**. *Startup Funds from the Agricultural and Biological Engineering (ABE) Department*. Purdue University, West Lafayette, Indiana, USA.
 
-- Total amount: **\$151,998**
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>40,000** (<span class="tex2jax_ignore mathjax_ignore">&#36;</span>20,000 for equipment, <span class="tex2jax_ignore mathjax_ignore">&#36;</span>10,000 for instructional support, and <span class="tex2jax_ignore mathjax_ignore">&#36;</span>10,000 in discretionary funds)
+
+18. January 1, 2022 – March 31, 2025. **Co-PI**. *Automated Record Keeping for Maintenance Operations via Tracking of Maintenance Vehicles using Telematics Tracks*. Indiana Department of Transportation (INDOT) Joint Transportation Research Program (JTRP) SPR-4605.
+
+    - Total amount: **<span class="tex2jax_ignore mathjax_ignore">&#36;</span>151,998**
 
 ## Media Coverage
 
@@ -162,7 +166,7 @@ author_profile: true
 
 13. March 2026. **Purdue Research Team Wants to Harness AI to Secure Corn Crops from Pathogenic Threats**. *The Mighty 790 KFGO*. Available at: [\[Link\]](https://kfgo.com/2026/03/24/purdue-research-team-wants-to-harness-ai-to-secure-corn-crops-from-pathogenic-threats/) \| [\[Archived Copy\]](https://yaguangzhang.github.io/files/MediaCoverage/202603_KFGO_SignAI.pdf).
 
-14. March 2026. **Purdue Secures \$450,000 DARPA Contract to Develop AI Early Warning System for Corn Crop Pathogens**. *AI News*. Complete AI Training. Available at: [\[Link\]](https://completeaitraining.com/news/purdue-secures-450000-darpa-contract-to-develop-ai-early/) \| [\[Archived Copy\]](https://yaguangzhang.github.io/files/MediaCoverage/202603_CompleteAITraining_SignAI.pdf).
+14. March 2026. **Purdue Secures <span class="tex2jax_ignore mathjax_ignore">&#36;</span>450,000 DARPA Contract to Develop AI Early Warning System for Corn Crop Pathogens**. *AI News*. Complete AI Training. Available at: [\[Link\]](https://completeaitraining.com/news/purdue-secures-450000-darpa-contract-to-develop-ai-early/) \| [\[Archived Copy\]](https://yaguangzhang.github.io/files/MediaCoverage/202603_CompleteAITraining_SignAI.pdf).
 
 15. March 2026. **Purdue Research Team Wants to Harness AI to Secure Corn Crops from Pathogenic Threats**. *College of Agriculture 2026 News & Stories*. Purdue University. Available at: [\[Link\]](https://ag.purdue.edu/news/2026/03/purdue-research-team-wants-to-harness-ai-to-secure-corn-crops-from-pathogenic-threats.html) \| [\[Archived Copy\]](https://yaguangzhang.github.io/files/MediaCoverage/2026_SignAI_Purdue%20research%20team%20wants%20to%20harness%20AI%20to%20secure%20corn%20crops.pdf).
 
